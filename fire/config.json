@@ -1,0 +1,18 @@
+{
+  "element": "FIRE",
+  "scan": {"target": "target.mind"},
+  "answer": ["hope"],
+  "music": "assets/music.mp3",
+  "animalScale": {"pair": 0.85},
+  "animals": {"pair": "assets/pair.png", "closed": "assets/dragon_closed.png", "open": "assets/dragon_open.png"},
+  "steps": [
+    {"id": "1.1", "type": "story", "animal": "pair", "title": "Welcome,<br>young bender", "text": "I can sense the flame burning within you. The spirits have recognized your passion and courage. From this moment forward, you belong to the Fire Nation."},
+    {"id": "1.2", "type": "story", "animal": "pair", "title": "Welcome,<br>young bender", "text": "This ring connects your world to ours. Our civilization has fallen, and we need people like you to help it rise from the ashes."},
+    {"id": "1.3", "type": "story", "animal": "pair", "title": "Welcome,<br>young bender", "text": "Find your fellow firebenders and grow stronger together. Remember, a single spark can illuminate an entire world."},
+    {"id": "2.1", "type": "story", "animal": "la", "title": "Riddle 1", "text": "I witnessed the fall of the Four Nations. Their flames disappeared, leaving behind nothing but ashes.", "titleClass": "big"},
+    {"id": "2.2", "type": "story", "animal": "la", "title": "Riddle 1", "text": "Yet we opened a passage to another world instead of accepting defeat.", "titleClass": "big"},
+    {"id": "3.1", "type": "question", "animal": "la", "title": "Riddle 1", "text": "Tell me, what can survive the destruction of something that no longer exists, without being a memory of the past?", "titleClass": "big"},
+    {"id": "3.2", "type": "correct", "animal": "la", "title": "Riddle 1", "text": "Yes! Hope!<br><br>Civilizations may turn to ashes, but as long as hope burns, their story is not over.", "titleClass": "big"},
+    {"id": "3.3", "type": "wrong", "animal": "la", "title": "Riddle 1", "text": "Almost there.<br>Try again.", "titleClass": "big"}
+  ]
+}

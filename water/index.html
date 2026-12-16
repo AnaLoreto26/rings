@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#b9a894">
+<title>Water | Ring</title>
+<link rel="stylesheet" href="../shared/css/style.css?v=20261216i">
+</head>
+<body class="el-water">
+  <video id="bg" playsinline muted autoplay></video>
+  <div id="veil"></div>
+
+  <section id="scan" hidden>
+    <img class="corner tl" src="../shared/ornaments/corner.svg" alt="">
+    <img class="corner tr" src="../shared/ornaments/corner.svg" alt="">
+    <img class="corner bl" src="../shared/ornaments/corner.svg" alt="">
+    <img class="corner br" src="../shared/ornaments/corner.svg" alt="">
+    <h1 id="scan-title">Your ring</h1>
+    <div id="reticle"><i></i><i></i><i></i><i></i></div>
+    <p id="scan-text">Point your camera at the ring</p>
+    <div class="scan-name"></div>
+  </section>
+  <div id="flash"></div>
+
+  <main id="stage" hidden>
+    <img class="corner tl" src="../shared/ornaments/corner.svg" alt="">
+    <img class="corner tr" src="../shared/ornaments/corner.svg" alt="">
+    <img class="corner bl" src="../shared/ornaments/corner.svg" alt="">
+    <img class="corner br" src="../shared/ornaments/corner.svg" alt="">
+
+    <section id="content">
+      <h1 id="title"></h1>
+      <p id="text"></p>
+      <form id="answer-form" autocomplete="off" hidden>
+        <input id="answer" type="text" placeholder="write your answer...." autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="send">
+      </form>
+    </section>
+
+    <div id="animal">
+      <div class="float">
+        <img data-a="pair"   alt="">
+        <img data-a="closed" alt="">
+        <img data-a="open"   alt="">
+      </div>
+    </div>
+
+    <footer>
+      <nav id="nav">
+        <button id="prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button id="next" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+        <button id="submit" type="button">Submit</button>
+      </nav>
+      <div id="element"></div>
+    </footer>
+  </main>
+
+  <div id="start">
+    <h1 class="name"></h1>
+    <p>Touch to begin</p>
+  </div>
+
+  <script src="../shared/js/scanner.js?v=20261216i"></script>
+  <script src="../shared/js/app.js?v=20261216i"></script>
+</body>
+</html>

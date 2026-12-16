@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#b9a894">
+<title>Ring</title>
+<link rel="stylesheet" href="shared/css/style.css?v=20261216i">
+</head>
+<body>
+  <video id="bg" playsinline muted autoplay></video>
+  <div id="veil"></div>
+
+  <section id="scan" hidden>
+    <img class="corner tl" src="shared/ornaments/corner.svg" alt="">
+    <img class="corner tr" src="shared/ornaments/corner.svg" alt="">
+    <img class="corner bl" src="shared/ornaments/corner.svg" alt="">
+    <img class="corner br" src="shared/ornaments/corner.svg" alt="">
+    <h1 id="scan-title">Your ring</h1>
+    <div id="reticle"><i></i><i></i><i></i><i></i></div>
+    <p id="scan-text">Allow camera access to find your ring</p>
+    <button id="allow" type="button" hidden>Allow camera</button>
+  </section>
+  <div id="flash"></div>
+
+  <script src="shared/js/scanner.js?v=20261216i"></script>
+  <script src="shared/js/hub.js?v=20261216i"></script>
+</body>
+</html>

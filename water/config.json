@@ -1,0 +1,18 @@
+{
+  "element": "WATER",
+  "scan": {"target": "target.mind"},
+  "answer": ["hope"],
+  "music": "assets/music.mp3",
+  "animals": {"pair": "assets/pair.png", "closed": "assets/la_closed.png", "open": "assets/la_open.png"},
+  "steps": [
+    {"id": "1.1", "type": "story", "animal": "pair", "title": "Welcome,<br>young bender", "text": "Like a river to the ocean, your journey has brought you here. You now belong to the Water Tribe."},
+    {"id": "1.2", "type": "story", "animal": "pair", "title": "Welcome,<br>young bender", "text": "This ring connects your world to ours. Our civilization has fallen, and we need people like you to lay its foundations once again."},
+    {"id": "1.3", "type": "story", "animal": "pair", "title": "Welcome,<br>young bender", "text": "Seek those who share your element to uncover ancient wisdom and restore balance. Even the smallest drop can change the world."},
+    {"id": "2.1", "type": "story", "animal": "la", "title": "Riddle 1", "text": "When the Four Nations disappeared, the rivers continued to flow, yet there was no one left to follow them.", "titleClass": "big"},
+    {"id": "2.2", "type": "story", "animal": "la", "title": "Riddle 1", "text": "We spirits searched beyond the boundaries of our world for something that survived a future that no longer existed.", "titleClass": "big"},
+    {"id": "2.3", "type": "story", "animal": "la", "title": "Riddle 1", "text": "It cannot be held, borrowed or seen, yet it is what allows us to believe in something that has not happened.", "titleClass": "big"},
+    {"id": "3.0", "type": "question", "animal": "la", "title": "Riddle 1", "text": "What did we find in humanity?", "titleClass": "big"},
+    {"id": "3.1", "type": "correct", "animal": "la", "title": "Riddle 1", "text": "Correct. Hope.<br><br>The strongest civilization begins with someone who believes it can be built.", "titleClass": "big"},
+    {"id": "3.2", "type": "wrong", "animal": "la", "title": "Riddle 1", "text": "Almost there.<br>Try again.", "titleClass": "big"}
+  ]
+}

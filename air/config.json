@@ -1,0 +1,18 @@
+{
+  "element": "AIR",
+  "scan": {"target": "target.mind"},
+  "answer": ["hope"],
+  "music": "assets/music.mp3",
+  "animals": {"pair": "assets/bison_closed.png", "closed": "assets/bison_closed.png", "open": "assets/bison_open.png"},
+  "steps": [
+    {"id": "1.1", "type": "story", "animal": "la", "title": "Welcome,<br>young bender", "text": "The winds have finally brought you to me! The spirits have recognized your free and curious soul. From this moment forward, you belong to the Air Nomads."},
+    {"id": "1.2", "type": "story", "animal": "la", "title": "Welcome,<br>young bender", "text": "This ring connects your world to ours. Our civilization may be gone, but there is so much waiting to be rediscovered and rebuilt."},
+    {"id": "1.3", "type": "story", "animal": "la", "title": "Welcome,<br>young bender", "text": "Find your fellow airbenders and embrace the adventure together. Remember, all you need is a little courage to spread your wings."},
+    {"id": "2.1", "type": "story", "animal": "la", "title": "Riddle 1", "text": "I have flown above empty cities and temples where no laughter has been heard for years.", "titleClass": "big"},
+    {"id": "2.2", "type": "story", "animal": "la", "title": "Riddle 1", "text": "Then the spirits opened a portal, searching for people who had never seen our world.", "titleClass": "big"},
+    {"id": "2.3", "type": "story", "animal": "la", "title": "Riddle 1", "text": "Strange, isn't it? To believe that someone you have never met could change a future you cannot see.", "titleClass": "big"},
+    {"id": "3.0", "type": "question", "animal": "la", "title": "Riddle 1", "text": "What made us believe it was possible?", "titleClass": "big"},
+    {"id": "3.1", "type": "correct", "animal": "la", "title": "Riddle 1", "text": "That's right, hope!<br><br>Sometimes the most wonderful journeys begin before we even know where we are going.", "titleClass": "big"},
+    {"id": "3.2", "type": "wrong", "animal": "la", "title": "Riddle 1", "text": "Almost there.<br>Try again.", "titleClass": "big"}
+  ]
+}

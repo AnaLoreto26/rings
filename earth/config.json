@@ -1,0 +1,17 @@
+{
+  "element": "EARTH",
+  "scan": {"target": "target.mind"},
+  "answer": ["hope"],
+  "music": "assets/music.mp3",
+  "animals": {"pair": "assets/bison_closed.png", "closed": "assets/bison_closed.png", "open": "assets/bison_open.png"},
+  "steps": [
+    {"id": "1.1", "type": "story", "animal": "la", "title": "Welcome,<br>young bender", "text": "So, you have finally arrived. The earth has recognized your strength and determination. From this moment forward, you belong to the Earth Kingdom."},
+    {"id": "1.2", "type": "story", "animal": "la", "title": "Welcome,<br>young bender", "text": "This ring connects your world to ours. Our civilization has fallen, and we need people like you to lay its foundations once again."},
+    {"id": "1.3", "type": "story", "animal": "la", "title": "Welcome,<br>young bender", "text": "Find your fellow earthbenders and stand beside them. Remember, even the greatest mountain begins with a single stone."},
+    {"id": "2.1", "type": "story", "animal": "la", "title": "Riddle 1", "text": "The cities have fallen. Their foundations remain beneath the soil, but their people are gone.", "titleClass": "big"},
+    {"id": "2.2", "type": "story", "animal": "la", "title": "Riddle 1", "text": "When we searched for new inhabitants, we did not seek those who could lift the greatest stones, but those who could imagine a city where only ruins stood.", "titleClass": "big"},
+    {"id": "3.0", "type": "question", "animal": "la", "title": "Riddle 1", "text": "It has no roots, yet everything we rebuild begins with it.<br>Name it.", "titleClass": "big"},
+    {"id": "3.1", "type": "correct", "animal": "la", "title": "Riddle 1", "text": "Correct. Hope.<br><br>The strongest civilization begins with someone who believes it can be built.", "titleClass": "big"},
+    {"id": "3.2", "type": "wrong", "animal": "la", "title": "Riddle 1", "text": "Almost there.<br>Try again.", "titleClass": "big"}
+  ]
+}
